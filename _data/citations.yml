@@ -1,16 +1,16 @@
 metadata:
-  citations: 19
-  h_index: 2
+  citations: 24
+  h_index: 3
   i10_index: 0
-  last_updated: '2026-11-02'
+  last_updated: '2026-11-30'
 papers:
   q9V7p6kAAAAJ:9yKSN-GCB0IC:
-    citations: 2
+    citations: 4
     title: Global Uncertainty-Aware Planning for Magnetic Anomaly-Based Navigation
     year: '2024'
   q9V7p6kAAAAJ:IjCSPb-OGe4C:
     citations: 0
-    title: 'Lessons from RAITE: Real-World Evaluation of Robust Multi-Modal Target Detection and Tracking Under Adversarial Attacks'
+    title: 'Lessons from RAITE: real-world evaluation of robust multimodal target detection and tracking under adversarial attacks'
     year: '2025'
   q9V7p6kAAAAJ:Tyk-4Ss8FVUC:
     citations: 1
@@ -41,7 +41,7 @@ papers:
     title: 'Akule: Fast and Scalable Multi-Robot Motion Planning via Sparse Interaction Diffusion'
     year: '2026'
   q9V7p6kAAAAJ:u-x6o8ySG0sC:
-    citations: 6
+    citations: 8
     title: Real-time Uncertainty-Aware Motion Planning for Magnetic-based Navigation
     year: '2026'
   q9V7p6kAAAAJ:u5HHmVD_uO8C:
@@ -49,6 +49,6 @@ papers:
     title: 'Mechanical Networks: An Investigation Into Connected Kinematic Systems'
     year: '2023'
   q9V7p6kAAAAJ:zYLM7Y9cAGgC:
-    citations: 2
+    citations: 3
     title: 'Belief-Conditioned One-Step Diffusion: Real-Time Trajectory Planning with Just-Enough Sensing'
     year: '2025'
