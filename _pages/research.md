@@ -25,7 +25,7 @@ nav_order: 1
 </figure>
 
 <div class="research-thread">
-  <img class="preview z-depth-1 rounded" src="{{ '/assets/img/publication_preview/BEAMM_cropped.webp' | relative_url }}" alt="Magnetic field map built by a ground robot, with the uncertainty of the map quantified" loading="lazy">
+  <img class="preview z-depth-1 rounded" src="{{ '/assets/img/publication_preview/BEAMM_preview.webp' | relative_url }}" alt="Overhead view of a ground robot driving a lawnmower path across a wooden floor while BEAMM builds a magnetic field map, with a color scale for field strength and opacity showing certainty" loading="lazy">
   <div markdown="1">
 
 ### Thrust 1: Representing What the Robot Does Not Know
