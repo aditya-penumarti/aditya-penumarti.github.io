@@ -1,11 +1,11 @@
 metadata:
-  citations: 24
+  citations: 25
   h_index: 3
-  i10_index: 0
-  last_updated: '2026-11-30'
+  i10_index: 1
+  last_updated: '2026-12-11'
 papers:
   q9V7p6kAAAAJ:9yKSN-GCB0IC:
-    citations: 4
+    citations: 3
     title: Global Uncertainty-Aware Planning for Magnetic Anomaly-Based Navigation
     year: '2024'
   q9V7p6kAAAAJ:IjCSPb-OGe4C:
@@ -32,6 +32,10 @@ papers:
     citations: 2
     title: 'uscenes: A multimodal rgb and 3d sonar dataset for underwater robot perception'
     year: '2026'
+  q9V7p6kAAAAJ:_FxGoFyzp5QC:
+    citations: 0
+    title: 'HALo: Hilbert-Space Active Localizability for Scalar Field Navigation'
+    year: '2026'
   q9V7p6kAAAAJ:d1gkVwhDpl0C:
     citations: 3
     title: Fast marching based rendezvous path planning for a team of heterogeneous vehicles
@@ -41,13 +45,17 @@ papers:
     title: 'Akule: Fast and Scalable Multi-Robot Motion Planning via Sparse Interaction Diffusion'
     year: '2026'
   q9V7p6kAAAAJ:u-x6o8ySG0sC:
-    citations: 8
+    citations: 10
     title: Real-time Uncertainty-Aware Motion Planning for Magnetic-based Navigation
     year: '2026'
   q9V7p6kAAAAJ:u5HHmVD_uO8C:
     citations: 0
     title: 'Mechanical Networks: An Investigation Into Connected Kinematic Systems'
     year: '2023'
+  q9V7p6kAAAAJ:ufrVoPGSRksC:
+    citations: 0
+    title: 'Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network'
+    year: '2026'
   q9V7p6kAAAAJ:zYLM7Y9cAGgC:
     citations: 3
     title: 'Belief-Conditioned One-Step Diffusion: Real-Time Trajectory Planning with Just-Enough Sensing'
